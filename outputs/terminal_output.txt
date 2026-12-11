@@ -1,0 +1,25 @@
+=======================================================
+ Bell State Project: Multi-Qubit Gates & Entanglement
+=======================================================
+
+Bell State - state before measurement:
+  |00>  amplitude = +0.7071   probability = 0.50
+  |11>  amplitude = +0.7071   probability = 0.50
+
+Anti-Correlated Bell State - state before measurement:
+  |01>  amplitude = +0.7071   probability = 0.50
+  |10>  amplitude = +0.7071   probability = 0.50
+
+Bell State - measurement counts over 1024 shots:
+  00: 502  (49.0%)
+  11: 522  (51.0%)
+
+Anti-Correlated Bell State - measurement counts over 1024 shots:
+  01: 502  (49.0%)
+  10: 522  (51.0%)
+
+Qubit 0 Measured Alone - measurement counts over 1024 shots:
+  0: 507  (49.5%)
+  1: 517  (50.5%)
+
+All images and results saved in the 'outputs' folder.
